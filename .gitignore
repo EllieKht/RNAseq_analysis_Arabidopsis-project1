@@ -1,0 +1,41 @@
+.Rhistory
+.RData
+.Rproj.user/
+.Ruserdata
+.Rproj.user
+.Rhistory
+.RData
+.Rproj.user
+.Rproj.user/*
+.Rproj.user
+*.h5
+*.loom
+*.rds
+*.rda
+# Large scRNA-seq files
+*.rds
+*.rda
+*.h5
+*.h5ad
+*.loom
+*.gz
+
+# Raw data folders
+raw_data/
+output/
+# RStudio junk
+.Rhistory
+.RData
+.Rproj.user/
+
+# Large scRNA-seq files
+*.rds
+*.rda
+*.h5
+*.h5ad
+*.loom
+*.gz
+
+# Raw data folders
+raw_data/
+output/
